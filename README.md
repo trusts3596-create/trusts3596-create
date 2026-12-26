@@ -32,5 +32,5 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7CC8F8,50:B79CFF,100:F7A8D8&height=110&section=footer" alt="footer" />
   <br />
-  <sub>立绘：上善无形 · ZipZipPipe · AnimaVN / <a href="https://www.pixiv.net/users/129846508">我已经有杰米奈了</a>（CC BY-NC-SA 4.0）· <a href="https://github.com/trusts3596-create/trusts3596-create/blob/main/ASSETS-LICENSE.md">素材与授权</a></sub>
+  <sub>立绘：上善无形 · ZipZipPipe · AnimaVN / <a href="https://www.pixiv.net/users/129846508">我已经有杰米奈了</a>（CC BY-NC-SA 4.0）· <a href="https://github.com/trusts3596-create/trusts3596-create/blob/main/assets/CREDITS.md">素材与授权</a></sub>
 </div>
