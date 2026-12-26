@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300">
+  <defs>
+    <linearGradient id="lbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1126"/>
+      <stop offset="100%" stop-color="#1E1038"/>
+    </linearGradient>
+    <linearGradient id="lborder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="557" height="297" rx="16" fill="url(#lbg)" stroke="url(#lborder)" stroke-width="2.5"/>
+  <text x="24" y="36" fill="#FCE7F3" font-size="16" font-weight="700" font-family="Consolas, monospace">LANGUAGE MATRIX // 语言构成</text>
+  <clipPath id="stackClip"><rect x="24" y="62" width="512" height="14" rx="7"/></clipPath>
+  <g clip-path="url(#stackClip)"><rect x="24.0" y="62" width="332.0" height="14" fill="#C084FC"/><rect x="356.0" y="62" width="87.1" height="14" fill="#38BDF8"/><rect x="443.1" y="62" width="49.6" height="14" fill="#EC4899"/><rect x="492.7" y="62" width="30.1" height="14" fill="#FB923C"/><rect x="522.8" y="62" width="6.7" height="14" fill="#FACC15"/><rect x="529.5" y="62" width="6.6" height="14" fill="#34D399"/></g>
+  <text x="24" y="111" fill="#E2E8F0" font-size="12.5" font-family="Consolas, monospace" font-weight="600">Kotlin</text>
+    <rect x="126" y="99" width="290" height="15" rx="7.5" fill="#162040"/>
+    <rect x="126" y="99" width="280" height="15" rx="7.5" fill="#C084FC">
+      <animate attributeName="width" from="0" to="280" dur="0.9s" begin="0.00s" fill="freeze"/>
+    </rect>
+    <text x="536" y="111" text-anchor="end" fill="#C084FC" font-size="12.5" font-family="Consolas, monospace" font-weight="700">62.7%</text><text x="24" y="142" fill="#E2E8F0" font-size="12.5" font-family="Consolas, monospace" font-weight="600">ArkTS</text>
+    <rect x="126" y="130" width="290" height="15" rx="7.5" fill="#162040"/>
+    <rect x="126" y="130" width="73" height="15" rx="7.5" fill="#38BDF8">
+      <animate attributeName="width" from="0" to="73" dur="0.9s" begin="0.14s" fill="freeze"/>
+    </rect>
+    <text x="536" y="142" text-anchor="end" fill="#38BDF8" font-size="12.5" font-family="Consolas, monospace" font-weight="700">16.4%</text><text x="24" y="173" fill="#E2E8F0" font-size="12.5" font-family="Consolas, monospace" font-weight="600">C#</text>
+    <rect x="126" y="161" width="290" height="15" rx="7.5" fill="#162040"/>
+    <rect x="126" y="161" width="42" height="15" rx="7.5" fill="#EC4899">
+      <animate attributeName="width" from="0" to="42" dur="0.9s" begin="0.28s" fill="freeze"/>
+    </rect>
+    <text x="536" y="173" text-anchor="end" fill="#EC4899" font-size="12.5" font-family="Consolas, monospace" font-weight="700">9.4%</text><text x="24" y="204" fill="#E2E8F0" font-size="12.5" font-family="Consolas, monospace" font-weight="600">Java</text>
+    <rect x="126" y="192" width="290" height="15" rx="7.5" fill="#162040"/>
+    <rect x="126" y="192" width="25" height="15" rx="7.5" fill="#FB923C">
+      <animate attributeName="width" from="0" to="25" dur="0.9s" begin="0.42s" fill="freeze"/>
+    </rect>
+    <text x="536" y="204" text-anchor="end" fill="#FB923C" font-size="12.5" font-family="Consolas, monospace" font-weight="700">5.7%</text><text x="24" y="235" fill="#E2E8F0" font-size="12.5" font-family="Consolas, monospace" font-weight="600">JavaScript</text>
+    <rect x="126" y="223" width="290" height="15" rx="7.5" fill="#162040"/>
+    <rect x="126" y="223" width="6" height="15" rx="7.5" fill="#FACC15">
+      <animate attributeName="width" from="0" to="6" dur="0.9s" begin="0.56s" fill="freeze"/>
+    </rect>
+    <text x="536" y="235" text-anchor="end" fill="#FACC15" font-size="12.5" font-family="Consolas, monospace" font-weight="700">1.3%</text><text x="24" y="266" fill="#E2E8F0" font-size="12.5" font-family="Consolas, monospace" font-weight="600">Python</text>
+    <rect x="126" y="254" width="290" height="15" rx="7.5" fill="#162040"/>
+    <rect x="126" y="254" width="6" height="15" rx="7.5" fill="#34D399">
+      <animate attributeName="width" from="0" to="6" dur="0.9s" begin="0.70s" fill="freeze"/>
+    </rect>
+    <text x="536" y="266" text-anchor="end" fill="#34D399" font-size="12.5" font-family="Consolas, monospace" font-weight="700">1.2%</text>
+</svg>

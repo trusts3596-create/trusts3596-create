@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1126"/>
+      <stop offset="100%" stop-color="#1A123B"/>
+    </linearGradient>
+    <linearGradient id="sborder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="557" height="297" rx="16" fill="url(#sbg)" stroke="url(#sborder)" stroke-width="2.5"/>
+  <text x="24" y="36" fill="#E0F2FE" font-size="16" font-weight="700" font-family="Consolas, monospace">PLAYER STATS // 鱼塘战力</text>
+  <circle cx="516" cy="31" r="4" fill="#34D399">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="506" y="35" text-anchor="end" fill="#34D399" font-size="10" font-family="Consolas, monospace">LIVE</text>
+  <g>
+      <rect x="24" y="66" width="162" height="90" rx="12" fill="#131B3D" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <rect x="24" y="152" width="162" height="4" rx="2" fill="#38BDF8" opacity="0.85">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.40s" repeatCount="indefinite"/>
+      </rect>
+      <text x="105" y="94" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="Consolas, monospace" letter-spacing="1">CONTRIBUTIONS</text>
+      <text x="105" y="130" text-anchor="middle" fill="#38BDF8" font-size="30" font-weight="700" font-family="Consolas, monospace">81</text>
+    </g><g>
+      <rect x="198" y="66" width="162" height="90" rx="12" fill="#131B3D" stroke="#34D399" stroke-opacity="0.35"/>
+      <rect x="198" y="152" width="162" height="4" rx="2" fill="#34D399" opacity="0.85">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.65s" repeatCount="indefinite"/>
+      </rect>
+      <text x="279" y="94" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="Consolas, monospace" letter-spacing="1">CURR STREAK</text>
+      <text x="279" y="130" text-anchor="middle" fill="#34D399" font-size="30" font-weight="700" font-family="Consolas, monospace">0d</text>
+    </g><g>
+      <rect x="372" y="66" width="162" height="90" rx="12" fill="#131B3D" stroke="#FACC15" stroke-opacity="0.35"/>
+      <rect x="372" y="152" width="162" height="4" rx="2" fill="#FACC15" opacity="0.85">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.90s" repeatCount="indefinite"/>
+      </rect>
+      <text x="453" y="94" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="Consolas, monospace" letter-spacing="1">BEST STREAK</text>
+      <text x="453" y="130" text-anchor="middle" fill="#FACC15" font-size="30" font-weight="700" font-family="Consolas, monospace">3d</text>
+    </g><g>
+      <rect x="24" y="170" width="162" height="90" rx="12" fill="#131B3D" stroke="#C084FC" stroke-opacity="0.35"/>
+      <rect x="24" y="256" width="162" height="4" rx="2" fill="#C084FC" opacity="0.85">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="3.15s" repeatCount="indefinite"/>
+      </rect>
+      <text x="105" y="198" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="Consolas, monospace" letter-spacing="1">PUBLIC REPOS</text>
+      <text x="105" y="234" text-anchor="middle" fill="#C084FC" font-size="30" font-weight="700" font-family="Consolas, monospace">6</text>
+    </g><g>
+      <rect x="198" y="170" width="162" height="90" rx="12" fill="#131B3D" stroke="#F472B6" stroke-opacity="0.35"/>
+      <rect x="198" y="256" width="162" height="4" rx="2" fill="#F472B6" opacity="0.85">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="3.40s" repeatCount="indefinite"/>
+      </rect>
+      <text x="279" y="198" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="Consolas, monospace" letter-spacing="1">STARS EARNED</text>
+      <text x="279" y="234" text-anchor="middle" fill="#F472B6" font-size="30" font-weight="700" font-family="Consolas, monospace">5</text>
+    </g><g>
+      <rect x="372" y="170" width="162" height="90" rx="12" fill="#131B3D" stroke="#FB923C" stroke-opacity="0.35"/>
+      <rect x="372" y="256" width="162" height="4" rx="2" fill="#FB923C" opacity="0.85">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="3.65s" repeatCount="indefinite"/>
+      </rect>
+      <text x="453" y="198" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="Consolas, monospace" letter-spacing="1">PEAK / DAY</text>
+      <text x="453" y="234" text-anchor="middle" fill="#FB923C" font-size="30" font-weight="700" font-family="Consolas, monospace">45</text>
+    </g>
+</svg>
